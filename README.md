@@ -11,7 +11,7 @@
 
 ---
 
-<img align="right" width="330" src="assets/soc-analyst.svg" alt="Animated SOC analyst with a headset and a laptop, with security alerts floating above"/>
+<img align="right" width="330" src="assets/soc-analyst.svg" alt="Animated SOC analyst with a laptop, with security alerts floating above"/>
 
 ### 🛡️ About me
 
