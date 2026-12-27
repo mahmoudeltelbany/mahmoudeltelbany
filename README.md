@@ -1,39 +1,56 @@
-# Mahmoud Eltelbany
+<img src="assets/header.svg" width="100%" alt="Mahmoud Eltelbany, SOC and blue team"/>
 
-I focus on blue team work: phishing analysis, threat detection and understanding how attacks happen. I publish my security tools under the name **[HexRhino](https://mahmoudeltelbany.github.io/hexrhino/)**.
+<div align="center">
 
-## Main projects
+<img src="assets/typing.svg" width="700" alt="Phishing analysis with SPF, DKIM and DMARC, and alerts mapped to MITRE ATT&amp;CK"/>
 
-### 🔵 [GutHook](https://github.com/mahmoudeltelbany/GutHook-Phishing-Email-Analyzer): phishing email analyzer
+<a href="https://www.linkedin.com/in/mahmoud-eltelbany-b0914028b"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://github.com/mahmoudeltelbany?tab=repositories"><img src="assets/badges/repos.svg" alt="Projects"/></a>
 
-Examines a suspicious email without opening its links or attachments, explains every point of the risk score, and maps the attack to MITRE ATT&CK. Reads English and Arabic. For Windows and Linux.
+</div>
 
-[Architecture](https://github.com/mahmoudeltelbany/GutHook-Phishing-Email-Analyzer/blob/main/docs/architecture.md) · [Detection accuracy](https://github.com/mahmoudeltelbany/GutHook-Phishing-Email-Analyzer/blob/main/docs/accuracy.md) · [Sample report](https://github.com/mahmoudeltelbany/GutHook-Phishing-Email-Analyzer/blob/main/examples/phishing_credential_report.pdf)
+---
 
-### 🔴 [ReapEye](https://github.com/mahmoudeltelbany/ReapEye-Vulnerability-Scanner): vulnerability scanner
+<img align="right" width="420" src="assets/soc-analyst.svg" alt="Animated SOC analyst with a headset and a laptop, with security alerts floating above"/>
 
-Scans networks, web applications and Linux servers, ranks what it finds by risk, and writes a report. Desktop application and command line, for Kali Linux and Ubuntu.
+### 🛡️ About me
 
-[Architecture](https://github.com/mahmoudeltelbany/ReapEye-Vulnerability-Scanner/blob/main/docs/architecture.md) · [Measured against OpenVAS and Nikto](https://github.com/mahmoudeltelbany/ReapEye-Vulnerability-Scanner/blob/main/docs/benchmarks.md) · [Sample report](https://github.com/mahmoudeltelbany/ReapEye-Vulnerability-Scanner/blob/main/examples/example-report.pdf)
+I focus on blue team work: phishing analysis, threat detection and understanding how attacks happen.
 
-Both are free betas. Their source code is not public.
+- 🎣 **Phishing analysis:** headers, SPF, DKIM, DMARC, links and attachments
+- 🚨 **Threat detection:** Wazuh, Splunk, Sysmon and Snort, with findings mapped to MITRE ATT&CK
+- 🔎 **Log analysis:** failed logins, network scans and suspicious traffic
+- 🌐 **Networking:** TCP/IP, routing and switching, traffic analysis
+- 🧰 **Built:** [GutHook](https://github.com/mahmoudeltelbany/GutHook-Phishing-Email-Analyzer), a phishing email analyzer, and [ReapEye](https://github.com/mahmoudeltelbany/ReapEye-Vulnerability-Scanner), a vulnerability scanner
 
-## Open source
+<br clear="right"/>
 
-| Project | What it does |
-| --- | --- |
-| [Encryption-Engine](https://github.com/mahmoudeltelbany/Encryption-Engine) | Encrypts files with AES-256-GCM and a key derived with scrypt |
-| [Password-Security-Engine](https://github.com/mahmoudeltelbany/Password-Security-Engine) | Analyzes and generates passwords, and checks them against a policy |
-| [TCP-Port-Scanner](https://github.com/mahmoudeltelbany/TCP-Port-Scanner) | Multithreaded port scanner with service detection, standard library only |
+---
 
-## Labs
+### 🛠️ SOC toolkit
 
-- [Metasploitable 2](https://github.com/mahmoudeltelbany/metasploitable2-pentest-lab): recon, exploitation, network attacks and remediation
+<div align="center">
 
-## Tools and languages
+<img src="assets/toolkit.svg" width="760" alt="Wazuh, Splunk, Sysmon, Snort, Wireshark, Nmap, Nessus and MITRE ATT&amp;CK"/>
 
-Python · PySide6 · SQLAlchemy · Linux · Nmap · Metasploit · Hydra · Ettercap · MITRE ATT&CK
+</div>
 
-## Contact
+---
 
-[LinkedIn](https://www.linkedin.com/in/mahmoud-eltelbany-b0914028b) · [HexRhino](https://mahmoudeltelbany.github.io/hexrhino/)
+### 🚨 From alert to report
+
+<img src="assets/soc-workflow.svg" width="100%" alt="Alert, triage, investigate, contain, report"/>
+
+---
+
+<div align="center">
+
+### 💙 Let's connect
+
+<a href="https://www.linkedin.com/in/mahmoud-eltelbany-b0914028b"><img src="assets/badges/connect.svg" alt="Say hi on LinkedIn"/></a>
+
+*"Every alert is a question. The logs have the answer."*
+
+</div>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
