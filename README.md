@@ -4,6 +4,7 @@
 
 <img src="assets/typing.svg" width="700" alt="Phishing analysis with SPF, DKIM and DMARC, and alerts mapped to MITRE ATT&amp;CK"/>
 
+<a href="https://mahmoudeltelbany.github.io/"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/mahmoud-eltelbany-b0914028b"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:mahmoudeltelbany005@gmail.com"><img src="assets/badges/email.svg" alt="Email"/></a>
 <a href="https://github.com/mahmoudeltelbany?tab=repositories"><img src="assets/badges/repos.svg" alt="Projects"/></a>
